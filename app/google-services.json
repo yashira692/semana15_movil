@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "579874853902",
+    "project_id": "app-semana15",
+    "storage_bucket": "app-semana15.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:579874853902:android:c8f3ba7c20319ad216985f",
+        "android_client_info": {
+          "package_name": "com.example.movil_semana15"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAgz4BuzDY1Gm6DdRpgJfbTAXwWmQT7I10"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
